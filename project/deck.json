@@ -1,0 +1,84 @@
+{
+  "v": 5,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-12-04T16:10:07Z"
+  },
+  "lists": "css",
+  "format": {
+    "v": 1,
+    "shared": [
+      "project/deck.css"
+    ]
+  },
+  "title": "House style brand kit",
+  "order": [
+    "cover",
+    "method",
+    "questions",
+    "type-roles",
+    "type-tiers",
+    "type-scale",
+    "colour",
+    "logo",
+    "components",
+    "shape",
+    "motion",
+    "proof",
+    "banned",
+    "copy",
+    "x-rules",
+    "x-posts",
+    "x-posts-2",
+    "x-card",
+    "social",
+    "checklist"
+  ],
+  "cover": "cover",
+  "sections": {
+    "s1": {
+      "description": "What the kit is and the questions every build starts with",
+      "start": "cover"
+    },
+    "s2": {
+      "description": "Typefaces: the three jobs, the allowed pairings and the type scale",
+      "start": "type-roles"
+    },
+    "s3": {
+      "description": "Five colour sets to pick from, the mark, the personality object and the fee at the trade, corners and spacing",
+      "start": "colour"
+    },
+    "s4": {
+      "description": "Motion limits and where proof goes",
+      "start": "motion"
+    },
+    "s5": {
+      "description": "Banned patterns and copy rules",
+      "start": "banned"
+    },
+    "s6": {
+      "description": "Crypto X posts: the rules, eight formats, the two card designs and social sizes, then the final check",
+      "start": "x-rules"
+    }
+  },
+  "faces": {
+    "instrument-serif": {
+      "family": "Instrument Serif",
+      "href": "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap"
+    },
+    "inter-tight": {
+      "family": "Inter Tight",
+      "href": "https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&display=swap"
+    },
+    "ibm-plex-mono": {
+      "family": "IBM Plex Mono",
+      "href": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
+    },
+    "shippori-mincho": {
+      "family": "Shippori Mincho",
+      "href": "https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400&display=swap"
+    }
+  },
+  "designSystems": [],
+  "attachments": {}
+}

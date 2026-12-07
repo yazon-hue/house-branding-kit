@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>House style brand kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400&amp;display=swap">
+<style>
+html, body { margin: 0; background: #0d0f1a; }
+.frame { width: 100%; max-width: 1600px; margin: 0 auto 24px; aspect-ratio: 16 / 9; overflow: hidden; position: relative; container-type: inline-size; }
+.stage { width: 1920px; height: 1080px; transform-origin: 0 0; transform: scale(calc(100cqw / 1920px)); position: absolute; top: 0; left: 0; }
+.stage > section { width: 1920px; height: 1080px; box-sizing: border-box; position: relative; }
+h1, h2, h3, p { margin-top: 0; }
+/* House style deck: ultramarine ink, paper, one vermilion accent */
+section {
+  padding: 128px;
+  background: #1b25a6;
+  color: #ece6da;
+  font-family: 'Inter Tight', Arial, sans-serif;
+  font-size: 24px;
+  line-height: 1.45;
+  display: flex;
+  flex-direction: column;
+}
+section.paper { background: #ece6da; color: #1b25a6; }
+section.ember { background: #a8432a; color: #ece6da; }
+
+p { margin: 0; font-size: 24px; }
+
+.eyebrow {
+  font-family: 'IBM Plex Mono', 'Courier New', monospace;
+  font-size: 24px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #b9c2ea;
+  margin: 0 0 24px;
+}
+.paper .eyebrow { color: #a8432a; }
+.ember .eyebrow { color: #f3d9cf; }
+
+h2 {
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-weight: 400;
+  font-size: 88px;
+  line-height: 1.0;
+  letter-spacing: -0.01em;
+  margin: 0 0 48px;
+}
+h3 {
+  font-family: 'Inter Tight', Arial, sans-serif;
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  margin: 0 0 12px;
+}
+.lead { font-size: 32px; line-height: 1.35; color: #b9c2ea; max-width: 1180px; }
+.paper .lead { color: #2f3aa0; }
+.ember .lead { color: #f3d9cf; }
+.soft { color: #b9c2ea; }
+.paper .soft { color: #2f3aa0; }
+.mono { font-family: 'IBM Plex Mono', 'Courier New', monospace; }
+.serif { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; }
+.mincho { font-family: 'Shippori Mincho', Georgia, serif; font-weight: 400; }
+.note { font-family: 'IBM Plex Mono', 'Courier New', monospace; font-size: 24px; color: #b9c2ea; margin-top: 32px; }
+.paper .note { color: #2f3aa0; }
+
+/* Tables */
+.tbl { width: 100%; border-collapse: collapse; font-size: 24px; }
+.tbl th {
+  font-family: 'IBM Plex Mono', 'Courier New', monospace;
+  font-weight: 400;
+  font-size: 24px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  text-align: left;
+  color: #b9c2ea;
+  padding: 0 24px 14px 0;
+  border-bottom: 1px solid #6b74d4;
+}
+.tbl td { padding: 13px 24px 13px 0; border-bottom: 1px solid #3f49bb; vertical-align: top; }
+.paper .tbl th { color: #a8432a; border-bottom: 1px solid #1b25a6; }
+.paper .tbl td { border-bottom: 1px solid #c9c4d2; }
+.tbl .tag { font-family: 'IBM Plex Mono', 'Courier New', monospace; }
+
+/* Cards and grids */
+.row { display: flex; gap: 32px; }
+.col { display: flex; flex-direction: column; }
+.card { flex: 1; border-top: 1px solid #6b74d4; padding-top: 24px; }
+.paper .card { border-top: 1px solid #1b25a6; }
+.card .num { font-family: 'IBM Plex Mono', 'Courier New', monospace; font-size: 24px; color: #b9c2ea; margin-bottom: 20px; }
+.paper .card .num { color: #a8432a; }
+.card .body { font-size: 24px; color: #b9c2ea; }
+.paper .card .body { color: #2f3aa0; }
+
+/* Cover */
+.cover-title {
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-weight: 400;
+  font-size: 200px;
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  margin: 0;
+  animation: unblur 1.1s cubic-bezier(.16,1,.3,1) both;
+}
+@keyframes unblur { from { opacity: 0; filter: blur(12px); } }
+
+/* Gentle arrival for content blocks */
+.rise { animation: rise .6s cubic-bezier(.16,1,.3,1) both; }
+.d1 { animation-delay: .08s; }
+.d2 { animation-delay: .16s; }
+.d3 { animation-delay: .24s; }
+.d4 { animation-delay: .32s; }
+.d5 { animation-delay: .40s; }
+@keyframes rise { from { opacity: 0; transform: translateY(16px); } }
+
+/* Colour swatches */
+.world { flex: 1; display: flex; flex-direction: column; }
+.world .name { font-size: 32px; font-weight: 500; letter-spacing: -0.02em; margin-bottom: 16px; }
+.chip { height: 72px; border: 1px solid #6b74d4; }
+.chip.big { height: 144px; }
+.chip-label { font-family: 'IBM Plex Mono', 'Courier New', monospace; font-size: 24px; color: #b9c2ea; margin: 8px 0 16px; }
+
+/* Buttons and shapes */
+.btn { font-size: 24px; font-weight: 500; padding: 20px 32px; border-radius: 8px; background: #ece6da; color: #1b25a6; }
+.btn.ghost { background: transparent; color: #ece6da; border: 1px solid #ece6da; }
+.radius-box { width: 240px; height: 160px; border: 2px solid #ece6da; }
+.bar { height: 24px; background: #ece6da; }
+
+/* Before and after */
+.pair { display: flex; gap: 48px; padding: 24px 0; border-top: 1px solid #c9c4d2; }
+.pair .label { width: 140px; flex-shrink: 0; font-family: 'IBM Plex Mono', 'Courier New', monospace; font-size: 24px; }
+.pair .before { color: #5a5f8a; text-decoration: line-through; }
+.pair .after { color: #1b25a6; }
+
+/* Big statement */
+.statement {
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-weight: 400;
+  font-size: 200px;
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  margin: 0 0 56px;
+}
+
+/* Checklist */
+.check { display: flex; gap: 32px; padding: 14px 0; border-top: 1px solid #c9c4d2; font-size: 32px; letter-spacing: -0.01em; }
+.check .n { font-family: 'IBM Plex Mono', 'Courier New', monospace; font-size: 24px; color: #a8432a; width: 56px; flex-shrink: 0; padding-top: 6px; }
+
+/* Type specimens */
+.spec { flex: 1; display: flex; flex-direction: column; border-top: 1px solid #6b74d4; padding-top: 24px; }
+.spec .k { font-family: 'IBM Plex Mono', 'Courier New', monospace; font-size: 24px; color: #b9c2ea; margin-bottom: 32px; }
+.spec .face { font-size: 32px; font-weight: 500; letter-spacing: -0.02em; margin-bottom: 24px; }
+.spec .rule { font-size: 24px; color: #b9c2ea; margin-top: auto; }
+.scale-row { display: flex; align-items: baseline; border-top: 1px solid #3f49bb; padding: 12px 0; }
+.scale-row .k { width: 440px; flex-shrink: 0; font-family: 'IBM Plex Mono', 'Courier New', monospace; font-size: 24px; color: #b9c2ea; }
+.paper .tbl td.mincho { font-family: 'Shippori Mincho', Georgia, serif; }
+
+/* Mock X cards */
+.mock { width: 720px; height: 405px; padding: 28px 32px; display: flex; flex-direction: column; border: 1px solid #6b74d4; }
+.mock.light { background: #ece6da; color: #1b25a6; }
+.mock.dark { background: #141c85; color: #ece6da; }
+.mock .eb { font-family: 'IBM Plex Mono', 'Courier New', monospace; font-size: 24px; letter-spacing: 0.06em; text-transform: uppercase; }
+.mock.light .eb { color: #a8432a; }
+.mock.dark .eb { color: #b9c2ea; }
+.mock .url { font-family: 'IBM Plex Mono', 'Courier New', monospace; font-size: 24px; margin-top: auto; align-self: flex-end; }
+.mock .fig { font-family: 'IBM Plex Mono', 'Courier New', monospace; font-weight: 500; font-size: 88px; line-height: 1; letter-spacing: -0.02em; margin: 24px 0 8px; }
+
+/* Components */
+.panel { border: 1px solid #1b25a6; padding: 24px; }
+.panel .line { display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', 'Courier New', monospace; font-size: 24px; padding: 8px 0; border-bottom: 1px solid #c9c4d2; }
+.honest { font-family: 'IBM Plex Mono', 'Courier New', monospace; font-size: 24px; color: #a8432a; margin-top: 8px; }
+
+/* Post rule lists */
+.rules { display: flex; flex-direction: column; }
+.rules p { padding: 12px 0; border-top: 1px solid #3f49bb; font-size: 28px; letter-spacing: -0.01em; }
+
+/* Void colour set slide */
+section.void { background: #06070a; color: #f5f7ff; }
+.void .eyebrow { color: #aeb6c2; }
+.void .soft { color: #aeb6c2; }
+.void .chip { border: 1px solid #2a2f3d; }
+.void .chip-label { color: #aeb6c2; }
+.void .vbtn { font-size: 24px; font-weight: 500; padding: 20px 32px; border-radius: 8px; background: #3d5afe; color: #f5f7ff; }
+
+</style>
+<script>
+// Fallback scaling for browsers without container-query units in transforms
+function fit() {
+  document.querySelectorAll('.frame').forEach(f => {
+    f.querySelector('.stage').style.transform = 'scale(' + (f.clientWidth / 1920) + ')';
+  });
+}
+addEventListener('resize', fit); addEventListener('DOMContentLoaded', fit);
+</script>
+</head>
+<body>
+<div class="frame" id="s1"><div class="stage"><section id="cover" style="justify-content:space-between">
+<svg aria-label="Thin construction lines: a large circle and a cross" width="1920" height="1080" viewBox="0 0 1920 1080" style="position:absolute;left:0;top:0;width:1920px;height:1080px"><circle cx="1380" cy="540" r="420" fill="none" stroke="#4b55c2" stroke-width="1.5"/><circle cx="1380" cy="540" r="210" fill="none" stroke="#4b55c2" stroke-width="1"/><line x1="1380" y1="0" x2="1380" y2="1080" stroke="#4b55c2" stroke-width="1"/><line x1="0" y1="540" x2="1920" y2="540" stroke="#4b55c2" stroke-width="1"/><circle cx="1380" cy="540" r="6" fill="#ece6da"/><circle cx="960" cy="540" r="6" fill="#ece6da"/><circle cx="1800" cy="540" r="6" fill="#ece6da"/><circle cx="1380" cy="120" r="6" fill="#ece6da"/><circle cx="1380" cy="960" r="6" fill="#ece6da"/></svg>
+<p class="eyebrow">Brand kit · v1 · December 2026</p>
+<div>
+<h1 class="cover-title">House style</h1>
+<p class="lead rise d3" style="margin-top:40px;max-width:900px">The rules every website, app and X post starts from.</p>
+</div>
+
+</section>
+</div></div>
+<div class="frame" id="s2"><div class="stage"><section id="method">
+<p class="eyebrow">01 · Method</p>
+<h2>A look is built in this order.</h2>
+<div class="row" style="margin-top:24px">
+<div class="card rise d1"><p class="num">01</p><h3>Pick a metaphor</h3><p class="body">One world from outside crypto: an object, a craft, a place or a print process. It decides the name, hue, mark and motion.</p></div>
+<div class="card rise d2"><p class="num">02</p><h3>Write DESIGN.md</h3><p class="body">Tokens, type, logo rules and the image recipe go in one file before any page exists.</p></div>
+<div class="card rise d3"><p class="num">03</p><h3>Draw one mark</h3><p class="body">One geometric idea, one stroke weight, readable at 16px, in one colour.</p></div>
+<div class="card rise d4"><p class="num">04</p><h3>Put proof first</h3><p class="body">The first screen shows something real: the product, a live price, a wallet input.</p></div>
+<div class="card rise d5"><p class="num">05</p><h3>Run the audit</h3><p class="body">Zero banned patterns, zero off-token colours, 0 BAN from the writing checker.</p></div>
+</div>
+<p class="note" style="margin-top:auto">Each brand gets its own world, so no two builds share a look.</p>
+</section>
+</div></div>
+<div class="frame" id="s3"><div class="stage"><section id="questions" class="paper">
+<p class="eyebrow">02 · Before any build</p>
+<h2>Ten questions come first.</h2>
+<div class="row" style="gap:96px">
+<div class="col" style="flex:1">
+<div class="check"><span class="n">01</span><span>What does it do, in one sentence?</span></div>
+<div class="check"><span class="n">02</span><span>Who uses it every day?</span></div>
+<div class="check"><span class="n">03</span><span>Who pays, and is that the user?</span></div>
+<div class="check"><span class="n">04</span><span>How does it make money, and how much?</span></div>
+<div class="check"><span class="n">05</span><span>Where does the revenue go?</span></div>
+</div>
+<div class="col" style="flex:1">
+<div class="check"><span class="n">06</span><span>Who does this already?</span></div>
+<div class="check"><span class="n">07</span><span>Live, testnet or idea? Which numbers are real?</span></div>
+<div class="check"><span class="n">08</span><span>Is there a name, ticker or contract?</span></div>
+<div class="check"><span class="n">09</span><span>Site, app, posts or all of them, and by when?</span></div>
+<div class="check"><span class="n">10</span><span>Fonts, colours or budget to use or avoid?</span></div>
+</div>
+</div>
+<p class="note" style="margin-top:auto">A missing answer is usually what makes a brand generic, so the build waits for it.</p>
+</section>
+</div></div>
+<div class="frame" id="s4"><div class="stage"><section id="type-roles">
+<p class="eyebrow">03 · Type</p>
+<h2>Three typefaces, one job each.</h2>
+<div class="row" style="gap:48px;flex:1">
+<div class="spec rise d1">
+<p class="k">Display · voice</p>
+<p class="serif" style="font-size:120px;line-height:0.95;letter-spacing:-0.02em;margin-bottom:32px">Fills under 400ms.</p>
+<p class="face">Instrument Serif 400</p>
+<p class="rule">Headlines only. Regular weight, never bold. Tracking -1% to -3%.</p>
+</div>
+<div class="spec rise d2">
+<p class="k">Text · reading</p>
+<p style="font-size:32px;line-height:1.4;margin-bottom:32px">Launch a coin in under a minute. It trades on Solana the moment it goes live, and every fill shows on-chain.</p>
+<p class="face">Inter Tight 400 and 500</p>
+<p class="rule">Body, nav and buttons. Body text never drops below 62% of the paper colour.</p>
+</div>
+<div class="spec rise d3">
+<p class="k">Mono · data</p>
+<p class="mono" style="font-size:32px;line-height:1.6;margin-bottom:32px">FEE 0.50%<br>VOL 24H $1.2M<br>CA 7xKX…gAsU<br>+12.4% · -3.1%</p>
+<p class="face">IBM Plex Mono 400</p>
+<p class="rule">Prices, addresses, hashes, tickers and times. Tabular figures so columns line up.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame" id="s5"><div class="stage"><section id="type-tiers" class="paper">
+<p class="eyebrow">04 · Allowed pairings</p>
+<h2>Pick one row per brand.</h2>
+<table class="tbl">
+<tr><th style="width:330px">Row</th><th style="width:520px">Display</th><th style="width:380px">Text</th><th>Mono</th></tr>
+<tr><td>Concept-led</td><td class="mincho" style="font-size:32px">Shippori Mincho</td><td>Onest</td><td class="tag">IBM Plex Mono</td></tr>
+<tr><td>Editorial</td><td class="serif" style="font-size:32px">Instrument Serif 400</td><td>Inter Tight</td><td class="tag">IBM Plex Mono</td></tr>
+<tr><td>Geist</td><td>Geist Serif 400, -3%</td><td>Geist</td><td class="tag">IBM Plex Mono</td></tr>
+<tr><td>Poster</td><td>Space Grotesk 700, H1 only</td><td>Inter</td><td class="tag">IBM Plex Mono</td></tr>
+<tr><td>One family</td><td>Inter 500 to 600, -4%</td><td>Inter</td><td class="tag">Fragment Mono</td></tr>
+<tr><td>Paid upgrade</td><td>GT Alpina, Times Now, Druk</td><td>Degular, Aeonik</td><td class="tag">IBM Plex Mono</td></tr>
+</table>
+<p style="margin-top:32px;font-size:24px">Banned: Syne, Fraunces, Neue Montreal with Editorial New, Inter at default tracking, any bold serif headline.</p>
+<p class="note" style="margin-top:auto">Concept-led takes its display face from the brand idea; Shippori Mincho suits a Japanese one. A deck loads four faces, so rows three to six are set in Inter Tight here.</p>
+</section>
+</div></div>
+<div class="frame" id="s6"><div class="stage"><section id="type-scale">
+<p class="eyebrow">05 · Type scale, shown at 2x</p>
+<h2 style="margin-bottom:32px">Six sizes, used everywhere.</h2>
+<div class="scale-row"><span class="k">Display 88 · serif · -1%</span><span class="serif" style="font-size:176px;line-height:1">400ms fills.</span></div>
+<div class="scale-row"><span class="k">H2 56 · serif · -1%</span><span class="serif" style="font-size:112px;line-height:1">Every coin, one page.</span></div>
+<div class="scale-row"><span class="k">H3 26 · sans 500 · -2%</span><span style="font-size:52px;line-height:1.15;font-weight:500;letter-spacing:-0.02em">How a fill settles</span></div>
+<div class="scale-row"><span class="k">Body 16 · sans 400</span><span style="font-size:32px">Trades cost 0.5% and settle on Solana.</span></div>
+<div class="scale-row"><span class="k">UI 14 · sans 500</span><span style="font-size:28px;font-weight:500">Open the app</span></div>
+<div class="scale-row"><span class="k">Meta 12 · mono caps</span><span class="mono" style="font-size:24px;text-transform:uppercase;letter-spacing:0.06em">Live · 14:00 UTC</span></div>
+</section>
+</div></div>
+<div class="frame" id="s7"><div class="stage"><section id="colour">
+<p class="eyebrow">06 · Colour</p>
+<h2>One colour set per project.</h2>
+<div class="row" style="gap:32px">
+<div class="world rise d1">
+<p class="name">1 · Mocha</p>
+<div class="chip big" style="background:#4a3428;height:112px"></div><p class="chip-label">base #4a3428</p>
+<div class="row" style="gap:12px;flex-wrap:wrap"><div style="width:145px"><div class="chip" style="background:#36251c"></div><p class="chip-label">#36251c</p></div><div style="width:145px"><div class="chip" style="background:#f1ebe2"></div><p class="chip-label">#f1ebe2</p></div><div style="width:145px"><div class="chip" style="background:#cdb9a6"></div><p class="chip-label">#cdb9a6</p></div></div>
+</div>
+<div class="world rise d2">
+<p class="name">2 · Ultramarine</p>
+<div class="chip big" style="background:#1b25a6;height:112px"></div><p class="chip-label">base #1b25a6</p>
+<div class="row" style="gap:12px;flex-wrap:wrap"><div style="width:145px"><div class="chip" style="background:#141c85"></div><p class="chip-label">#141c85</p></div><div style="width:145px"><div class="chip" style="background:#dde3f1"></div><p class="chip-label">#dde3f1</p></div><div style="width:145px"><div class="chip" style="background:#8a94e6"></div><p class="chip-label">#8a94e6</p></div></div>
+</div>
+<div class="world rise d3">
+<p class="name">3 · Paper and ink</p>
+<div class="chip big" style="background:#f4e6cf;height:112px"></div><p class="chip-label">base #f4e6cf</p>
+<div class="row" style="gap:12px;flex-wrap:wrap"><div style="width:145px"><div class="chip" style="background:#192e49"></div><p class="chip-label">#192e49</p></div><div style="width:145px"><div class="chip" style="background:#0e1f33"></div><p class="chip-label">#0e1f33</p></div><div style="width:145px"><div class="chip" style="background:#a8432a"></div><p class="chip-label">#a8432a</p></div></div>
+</div>
+<div class="world rise d4">
+<p class="name">4 · Obsidian</p>
+<div class="chip big" style="background:#05080d;height:112px"></div><p class="chip-label">base #05080d</p>
+<div class="row" style="gap:12px;flex-wrap:wrap"><div style="width:145px"><div class="chip" style="background:#0b1119"></div><p class="chip-label">#0b1119</p></div><div style="width:145px"><div class="chip" style="background:#eef3f8"></div><p class="chip-label">#eef3f8</p></div><div style="width:145px"><div class="chip" style="background:#cdeef9"></div><p class="chip-label">#cdeef9</p></div></div>
+</div>
+<div class="world rise d5">
+<p class="name">5 · Void</p>
+<div class="chip big" style="background:#06070a;height:112px"></div><p class="chip-label">base #06070a</p>
+<div class="row" style="gap:12px;flex-wrap:wrap"><div style="width:145px"><div class="chip" style="background:#141724"></div><p class="chip-label">#141724</p></div><div style="width:145px"><div class="chip" style="background:#f5f7ff"></div><p class="chip-label">#f5f7ff</p></div><div style="width:145px"><div class="chip" style="background:#3d5afe"></div><p class="chip-label">#3d5afe</p></div><div style="width:145px"><div class="chip" style="background:#ff2fa3"></div><p class="chip-label">#ff2fa3</p></div></div>
+</div>
+</div>
+<div class="row" style="margin-top:auto;gap:40px">
+<p class="soft" style="flex:1">Swatch order: base, one step darker, paper, accent. You pick the set before each build starts.</p>
+<p class="soft" style="flex:1">Body text sits at 62% of the paper colour or brighter. The accent means action, focus or a live price.</p>
+<p class="soft" style="flex:1">Marketing pages keep profit and loss in palette, always signed. Green and red appear only inside the trading app.</p>
+</div>
+</section>
+</div></div>
+<div class="frame" id="s8"><div class="stage"><section id="logo" class="paper">
+<p class="eyebrow">07 · Mark and wordmark</p>
+<h2>One idea, one stroke, one colour.</h2>
+<div class="row" style="gap:80px;flex:1">
+<table class="tbl" style="width:920px">
+<tr><th style="width:260px">Item</th><th>Rule</th></tr>
+<tr><td>Mark</td><td>One geometric idea, one stroke weight</td></tr>
+<tr><td>Clear space</td><td>Half the mark width on every side</td></tr>
+<tr><td>Minimum</td><td>Mark 16px, lockup 96px</td></tr>
+<tr><td>Colour</td><td>Paper or accent on dark, base on light</td></tr>
+<tr><td>Never</td><td>Gradients, outlines, shadows or fills</td></tr>
+<tr><td>Wordmark</td><td>Lowercase, text face at 500, tracked -4%</td></tr>
+<tr><td>Files</td><td>Mark, lockup and wordmark SVGs, one per size</td></tr>
+</table>
+<div class="col" style="flex:1">
+<svg aria-label="Example mark: a circle cut by a horizontal line, with a dashed clear-space box around it" width="560" height="420" viewBox="0 0 560 420" style="width:560px;height:420px"><rect x="100" y="30" width="360" height="360" fill="none" stroke="#a8432a" stroke-width="2" stroke-dasharray="10 8"/><circle cx="280" cy="210" r="120" fill="none" stroke="#1b25a6" stroke-width="10"/><line x1="160" y1="230" x2="400" y2="230" stroke="#1b25a6" stroke-width="10" stroke-linecap="round"/><line x1="160" y1="400" x2="220" y2="400" stroke="#a8432a" stroke-width="2"/><text x="230" y="408" font-family="IBM Plex Mono, monospace" font-size="22" fill="#a8432a">clear space = half the mark</text></svg>
+<div class="row" style="align-items:center;gap:20px;margin-top:24px">
+<svg aria-label="Example lockup" width="64" height="64" viewBox="0 0 64 64" style="width:64px;height:64px"><circle cx="32" cy="32" r="22" fill="none" stroke="#1b25a6" stroke-width="4"/><line x1="10" y1="36" x2="54" y2="36" stroke="#1b25a6" stroke-width="4" stroke-linecap="round"/></svg>
+<p style="font-size:56px;font-weight:500;letter-spacing:-0.04em;line-height:1">kiln</p>
+</div>
+<p class="note" style="margin-top:16px">Example only, not a real brand.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame" id="s9"><div class="stage"><section id="components" class="paper">
+<p class="eyebrow">08 · Components</p>
+<h2>Two parts every product ships with.</h2>
+<div class="row" style="gap:96px;flex:1">
+<div class="card rise d1" style="display:flex;flex-direction:column">
+<p class="num">Personality object</p>
+<svg aria-label="Example pixel-art object: a small kiln with a lit door" width="280" height="280" viewBox="0 0 12 12" style="width:280px;height:280px;margin-bottom:24px" shape-rendering="crispEdges"><rect x="4" y="1" width="4" height="1" fill="#1b25a6"/><rect x="3" y="2" width="6" height="1" fill="#1b25a6"/><rect x="2" y="3" width="8" height="1" fill="#1b25a6"/><rect x="2" y="4" width="8" height="6" fill="#1b25a6"/><rect x="4" y="6" width="4" height="4" fill="#ece6da"/><rect x="5" y="7" width="2" height="3" fill="#a8432a"/><rect x="1" y="10" width="10" height="1" fill="#1b25a6"/><rect x="5" y="0" width="2" height="1" fill="#a8432a"/></svg>
+<p class="body">One object from the brand idea, drawn in a second medium: pixel, engraving or ASCII. It becomes the avatar, the banner and the mascot, and it changes state.</p>
+</div>
+<div class="card rise d2" style="display:flex;flex-direction:column">
+<p class="num">Fee at the trade</p>
+<div class="panel" style="margin-bottom:24px">
+<p style="font-weight:500;font-size:28px;margin-bottom:8px">Buy KILN</p>
+<div class="line"><span>You pay</span><span>$50.00</span></div>
+<div class="line"><span>Fee 0.5%</span><span>$0.25</span></div>
+<div class="line"><span>You get about</span><span>16,040 KILN</span></div>
+<p class="honest">10% of every fee buys back and burns KILN</p>
+</div>
+<p class="body">The user sees the fee in dollars before they sign, plus the buyback rule. What the team earns and how much supply it holds never appear.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame" id="s10"><div class="stage"><section id="shape">
+<p class="eyebrow">09 · Corners and spacing</p>
+<h2>Square corners on a 4px grid.</h2>
+<div class="row" style="gap:96px;flex:1">
+<div class="col" style="flex:1">
+<p class="k mono soft" style="margin-bottom:24px">Radius</p>
+<div class="row" style="gap:32px;align-items:flex-end">
+<div><div class="radius-box" style="border-radius:0"></div><p class="chip-label">0 · sharp</p></div>
+<div><div class="radius-box" style="border-radius:8px"></div><p class="chip-label">8 · buttons</p></div>
+<div><div class="radius-box" style="border-radius:14px"></div><p class="chip-label">14 · cards, max</p></div>
+</div>
+<p class="soft" style="margin-top:16px">Pills only for a floating nav capsule.</p>
+<p class="k mono soft" style="margin:56px 0 24px">Buttons</p>
+<div class="row" style="gap:24px;align-items:center">
+<p class="btn">Open the app</p>
+<p class="btn ghost">Read the docs</p>
+</div>
+<p class="soft" style="margin-top:16px">Filled button: one per hero. Outline button for everything else.</p>
+</div>
+<div class="col" style="width:620px">
+<p class="k mono soft" style="margin-bottom:24px">Spacing, shown at 4x</p>
+<div class="row" style="align-items:center;gap:24px;margin-bottom:16px"><span class="mono soft" style="width:72px">8</span><div class="bar" style="width:32px"></div></div>
+<div class="row" style="align-items:center;gap:24px;margin-bottom:16px"><span class="mono soft" style="width:72px">12</span><div class="bar" style="width:48px"></div></div>
+<div class="row" style="align-items:center;gap:24px;margin-bottom:16px"><span class="mono soft" style="width:72px">16</span><div class="bar" style="width:64px"></div></div>
+<div class="row" style="align-items:center;gap:24px;margin-bottom:16px"><span class="mono soft" style="width:72px">24</span><div class="bar" style="width:96px"></div></div>
+<div class="row" style="align-items:center;gap:24px;margin-bottom:16px"><span class="mono soft" style="width:72px">36</span><div class="bar" style="width:144px"></div></div>
+<div class="row" style="align-items:center;gap:24px;margin-bottom:16px"><span class="mono soft" style="width:72px">48</span><div class="bar" style="width:192px"></div></div>
+<p class="soft" style="margin-top:32px">Content width 1000px. Sections 128px apart. Lines are 1px hairlines at 16% of paper.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame" id="s11"><div class="stage"><section id="motion">
+<p class="eyebrow">10 · Motion</p>
+<h2>One signature move, then quiet.</h2>
+<div class="row" style="gap:96px">
+<table class="tbl" style="width:860px">
+<tr><th style="width:300px">Moment</th><th>Duration</th></tr>
+<tr><td>Hover</td><td class="tag">150 to 280ms</td></tr>
+<tr><td>Reveal</td><td class="tag">300 to 600ms</td></tr>
+<tr><td>Signature</td><td class="tag">up to 1400ms, once</td></tr>
+<tr><td>Stagger</td><td class="tag">50 to 100ms</td></tr>
+<tr><td>Canvas loops</td><td class="tag">30fps, paused off-screen</td></tr>
+</table>
+<div class="row" style="gap:48px">
+<div><svg aria-label="Ease-out curve: fast start, long soft landing" width="300" height="300" viewBox="-10 -10 320 320" style="width:300px;height:300px"><rect x="0" y="0" width="300" height="300" fill="none" stroke="#3f49bb" stroke-width="1"/><path d="M0 300 C48 0 90 0 300 0" fill="none" stroke="#ece6da" stroke-width="4"/></svg><p class="chip-label">ease-out<br>.16, 1, .3, 1</p></div>
+<div><svg aria-label="Soft curve: gentler start and landing" width="300" height="300" viewBox="-10 -10 320 320" style="width:300px;height:300px"><rect x="0" y="0" width="300" height="300" fill="none" stroke="#3f49bb" stroke-width="1"/><path d="M0 300 C66 117 108 0 300 0" fill="none" stroke="#ece6da" stroke-width="4"/></svg><p class="chip-label">ease-soft<br>.22, .61, .36, 1</p></div>
+</div>
+</div>
+<div class="row" style="margin-top:auto;gap:40px">
+<p class="soft" style="flex:1">Scroll stays native. Nothing waits for the user to scroll before it plays.</p>
+<p class="soft" style="flex:1">Reduced-motion settings stop every loop, scrub and autoplay.</p>
+<p class="soft" style="flex:1">Trading screens get no decorative motion. Pulses and flashes only for live data.</p>
+</div>
+</section>
+</div></div>
+<div class="frame" id="s12"><div class="stage"><section id="proof" class="ember" style="justify-content:center">
+<p class="eyebrow">11 · Proof</p>
+<p class="statement">Proof goes on the first screen.</p>
+<p class="lead" style="max-width:1300px">A live price, the product itself, a wallet input or a backtest that shows its losses. Every figure links on-chain or carries the word demo.</p>
+</section>
+</div></div>
+<div class="frame" id="s13"><div class="stage"><section id="banned" class="paper">
+<p class="eyebrow">12 · Banned on sight</p>
+<h2>What makes a site look generated.</h2>
+<table class="tbl">
+<tr><th style="width:820px">Banned</th><th>Use instead</th></tr>
+<tr><td>Gradient backgrounds and gradient text</td><td>One flat hue</td></tr>
+<tr><td>Centred hero over three identical icon cards</td><td>Headline bottom-left, cards with real content</td></tr>
+<tr><td>Glass cards, coloured glows</td><td>Hairline seams, one soft shadow at most</td></tr>
+<tr><td>Indigo or violet buttons</td><td>Paper or accent buttons</td></tr>
+<tr><td>Pill buttons, radius above 14px</td><td>Square, 8px or 14px</td></tr>
+<tr><td>Uppercase eyebrow pills above headlines</td><td>A small mono label</td></tr>
+<tr><td>"10k+", "99.9%" and other unprovable stats</td><td>Three figures at most, each on-chain or marked demo</td></tr>
+<tr><td>Stock 3D blobs, emoji in the interface</td><td>Real product UI and the brand's image recipe</td></tr>
+</table>
+<p class="note" style="margin-top:auto">Hexagon buttons and classical halftone art are on the watch list: both are turning common.</p>
+</section>
+</div></div>
+<div class="frame" id="s14"><div class="stage"><section id="copy" class="paper">
+<p class="eyebrow">13 · Copy</p>
+<h2>Write the fact the phrase was hiding.</h2>
+<div class="col rise d1" style="margin-bottom:24px">
+<div class="pair"><span class="label">Before</span><span class="before">Nestled in Solana's vibrant landscape, Pulse stands as a testament to community-driven innovation.</span></div>
+<div class="pair" style="border-top:none;padding-top:0"><span class="label">After</span><span class="after">Pulse is a Solana trading terminal. Trades cost 0.5%, and 10% of every fee buys back PULSE at midnight UTC.</span></div>
+</div>
+<div class="col rise d2" style="margin-bottom:24px">
+<div class="pair"><span class="label">Before</span><span class="before">Excited to announce our v2 is live, highlighting our commitment to traders!</span></div>
+<div class="pair" style="border-top:none;padding-top:0"><span class="label">After</span><span class="after">v2 is live: limit orders, 0.3% fees, fills under 400ms.</span></div>
+</div>
+<div class="col rise d3">
+<div class="pair"><span class="label">Before</span><span class="before">Refined the hero section for improved clarity and flow.</span></div>
+<div class="pair" style="border-top:none;padding-top:0"><span class="label">After</span><span class="after">Hero: cut the subline to one sentence and moved the live price above the button.</span></div>
+</div>
+<p class="note" style="margin-top:auto">Never: em dashes, curly quotes, Title Case, delve, pivotal, seamless, unlock, "it's not X, it's Y", "in conclusion". All 40 patterns live in the human-writing skill.</p>
+</section>
+</div></div>
+<div class="frame" id="s15"><div class="stage"><section id="x-rules">
+<p class="eyebrow">14 · X posts</p>
+<h2>A post reads like a ledger entry.</h2>
+<div class="row" style="gap:96px">
+<div class="rules" style="flex:1">
+<p class="mono soft" style="border-top:none;font-size:24px">Shape</p>
+<p>A title line first.</p>
+<p>Up to three hyphen bullets with numbers.</p>
+<p>One sentence on why it counts.</p>
+<p>The deep link to the exact page, last.</p>
+</div>
+<div class="rules" style="flex:1.3">
+<p class="mono soft" style="border-top:none;font-size:24px">Rules</p>
+<p>No hashtags, emoji or dashes. One cashtag, your own.</p>
+<p>Round numbers in the caption, exact ones on the card.</p>
+<p>Explorer, Dune and wallet links go in the first reply.</p>
+<p>A dev note in first person under every ship post.</p>
+<p>Bio: we never DM first, and the only CA is on the site.</p>
+</div>
+</div>
+<p class="note" style="margin-top:auto">Product accounts need Premium: long captions, Articles and roughly ten times the reach of a free account.</p>
+</section>
+</div></div>
+<div class="frame" id="s16"><div class="stage"><section id="x-posts">
+<p class="eyebrow">15 · Post formats, launch week</p>
+<h2>Four posts every launch needs.</h2>
+<table class="tbl">
+<tr><th style="width:250px">Format</th><th style="width:330px">When</th><th style="width:640px">Caption</th><th>Media</th></tr>
+<tr><td>Launch post</td><td>Launch hour, pinned, never edited</td><td>"$TICKER is live on Solana." / the CA alone / the product line / domain</td><td>Brand card or a 15 to 30s video</td></tr>
+<tr><td>Ship note</td><td>Any feature live today</td><td>"[Feature] is live." / three bullets / why / deep link</td><td>Light card with the real UI</td></tr>
+<tr><td>Mechanism</td><td>Launch day, and after any change</td><td>Lead line / the fee users pay / the share that buys back and burns / docs link</td><td>Light card, user fee and buyback only</td></tr>
+<tr><td>Buyback</td><td>Same slot every week, slow weeks too</td><td>"[N] $TICKER bought back and burned this week." / supply burned so far / wallet in reply</td><td>Dark card, tokens burned as the big figure</td></tr>
+</table>
+<p class="note" style="margin-top:auto">Buybacks go out in tokens, never dollars: a dollar total lets anyone work out what the team made.</p>
+</section>
+</div></div>
+<div class="frame" id="s17"><div class="stage"><section id="x-posts-2">
+<p class="eyebrow">16 · Post formats, after launch</p>
+<h2>Four more once the product lasts.</h2>
+<table class="tbl">
+<tr><th style="width:250px">Format</th><th style="width:330px">When</th><th style="width:640px">Caption</th><th>Media</th></tr>
+<tr><td>Season</td><td>One incentive at a time</td><td>"Season 01 runs [dates]." / three rules / rules link</td><td>Dark card with an equation strip</td></tr>
+<tr><td>Notes #N</td><td>Every two to four weeks</td><td>X Article: what shipped, what went wrong, what comes next</td><td>5:2 header, 1200×480</td></tr>
+<tr><td>Clarification</td><td>Within hours of a rumour</td><td>"[Topic] clarification" / the claim / "This is false." / facts</td><td>Text only</td></tr>
+<tr><td>Mascot reply</td><td>A two-week test</td><td>One lowercase line. No link, no CA, no cashtag</td><td>The object in a set state, 1:1</td></tr>
+</table>
+<p class="note" style="margin-top:auto">Never pay people to post: X cut off post-to-earn apps in January 2026. Page grids and asset packs belong on a portfolio account.</p>
+</section>
+</div></div>
+<div class="frame" id="s18"><div class="stage"><section id="x-card">
+<p class="eyebrow">17 · Post cards</p>
+<h2>Two cards carry every post.</h2>
+<div class="row" style="gap:96px">
+<div>
+<div class="mock light rise d1">
+<p class="eb">Kiln · Launcher</p>
+<p class="serif" style="font-size:64px;line-height:1;letter-spacing:-0.01em;margin:24px 0 16px">Limit orders are live.</p>
+<p style="font-size:24px">Set a price and leave. The order fills on-chain.</p>
+<p class="mono" style="font-size:24px;margin-top:16px">MIN $5 · FEE 0.3% · EXPIRY 24H</p>
+<p class="url">kiln.fun/trade</p>
+</div>
+<p class="chip-label">Light product card: launches and new tools</p>
+</div>
+<div>
+<div class="mock dark rise d2">
+<p class="eb">Kiln · Season 01 · 8 to 31 Dec UTC</p>
+<p class="fig">12,480</p>
+<p style="font-size:24px">coins launched so far</p>
+<p class="mono" style="font-size:24px;margin-top:16px;color:#b9c2ea">Points = coins launched × days live</p>
+<p class="url" style="color:#b9c2ea">kiln.fun/season</p>
+</div>
+<p class="chip-label">Dark campaign card: seasons and milestones</p>
+</div>
+</div>
+<p class="soft" style="margin-top:auto">16:9, exported at 1600×900. Mono label top left, one headline or figure, one proof element, deep URL bottom right. Kiln is a made-up example.</p>
+</section>
+</div></div>
+<div class="frame" id="s19"><div class="stage"><section id="social">
+<p class="eyebrow">18 · Social sizes, drawn to one scale</p>
+<h2>Every surface has a fixed size.</h2>
+<div class="row" style="gap:48px;align-items:flex-end;margin-top:auto">
+<div><div style="width:330px;height:110px;border:2px solid #ece6da"></div><p class="chip-label">X header<br>1500×500<br>keep bottom-left clear</p></div>
+<div><div style="width:352px;height:198px;border:2px solid #ece6da"></div><p class="chip-label">Post card<br>1600×900<br>master 2400×1350</p></div>
+<div><div style="width:264px;height:138px;border:2px solid #ece6da"></div><p class="chip-label">Site share card<br>1200×628<br>never a post alone</p></div>
+<div><div style="width:264px;height:106px;border:2px solid #ece6da"></div><p class="chip-label">Article header<br>1200×480<br>5:2, same every issue</p></div>
+<div><div style="width:220px;height:220px;border:2px solid #ece6da;border-radius:50%"></div><p class="chip-label">Avatar master<br>1000×1000<br>circle-safe</p></div>
+</div>
+<p class="soft" style="margin-top:48px">Video: MP4, H.264, 1920×1080, 30 to 40 seconds, with the wordmark on the last frame. Free accounts cap video at 140 seconds.</p>
+</section>
+</div></div>
+<div class="frame" id="s20"><div class="stage"><section id="checklist" class="paper">
+<p class="eyebrow">19 · Final check</p>
+<h2>Before anything ships.</h2>
+<div class="col">
+<div class="check"><span class="n">01</span><span>Zero em dashes and zero curly quotes in every file.</span></div>
+<div class="check"><span class="n">02</span><span>The human-writing checker shows 0 BAN on all copy.</span></div>
+<div class="check"><span class="n">03</span><span>Every hex value in the code is a token.</span></div>
+<div class="check"><span class="n">04</span><span>The hero says what the product does in one line, with one button.</span></div>
+<div class="check"><span class="n">05</span><span>Nothing waits for a scroll before it shows.</span></div>
+<div class="check"><span class="n">06</span><span>Every number links on-chain or says demo.</span></div>
+<div class="check"><span class="n">07</span><span>The five-second test passes on a phone as well as a desktop.</span></div>
+<div class="check"><span class="n">08</span><span>The reply names one thing the founder hasn't thought of.</span></div>
+</div>
+</section>
+</div></div>
+</body>
+</html>
