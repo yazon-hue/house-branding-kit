@@ -20,7 +20,9 @@
     "type-tiers",
     "type-scale",
     "colour",
+    "gradients",
     "logo",
+    "logo-types",
     "components",
     "shape",
     "motion",
@@ -45,7 +47,7 @@
       "start": "type-roles"
     },
     "s3": {
-      "description": "Five colour sets to pick from, the mark, the personality object and the fee at the trade, corners and spacing",
+      "description": "Five colour sets and their gradients, the mark and three mark types, the personality object and the fee at the trade, corners and spacing",
       "start": "colour"
     },
     "s4": {

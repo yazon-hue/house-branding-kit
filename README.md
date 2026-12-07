@@ -1,6 +1,6 @@
 # House branding kit
 
-The house style every website, app and X post starts from: typefaces and their jobs, five colour sets, logo rules, components, motion limits, banned patterns, copy rules, X post formats and social sizes. 20 slides.
+The house style every website, app and X post starts from: typefaces and their jobs, five colour sets and their gradients, logo rules and mark types, components, motion limits, banned patterns, copy rules, X post formats and social sizes. 22 slides.
 
 ## What's here
 
