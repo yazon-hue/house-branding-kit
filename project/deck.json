@@ -1,26 +1,47 @@
 {
   "v": 5,
+  "attachments": {},
+  "cover": "cover",
   "createdOnFiles": {
-    "v": 1,
-    "at": "2026-12-04T16:10:07Z"
+    "at": "2026-12-04T16:10:07Z",
+    "v": 1
   },
-  "lists": "css",
+  "designSystems": [],
+  "faces": {
+    "fragment-mono": {
+      "family": "Fragment Mono",
+      "href": "https://fonts.googleapis.com/css2?family=Fragment+Mono&display=swap"
+    },
+    "funnel-display": {
+      "family": "Funnel Display",
+      "href": "https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&display=swap"
+    },
+    "gloock": {
+      "family": "Gloock",
+      "href": "https://fonts.googleapis.com/css2?family=Gloock&display=swap"
+    },
+    "schibsted-grotesk": {
+      "family": "Schibsted Grotesk",
+      "href": "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&display=swap"
+    }
+  },
   "format": {
-    "v": 1,
     "shared": [
       "project/deck.css"
-    ]
+    ],
+    "v": 1
   },
-  "title": "House style brand kit",
+  "lists": "css",
   "order": [
     "cover",
     "method",
     "questions",
     "type-roles",
     "type-tiers",
-    "type-paid",
+    "type-set",
     "type-scale",
     "type-numbers",
+    "type-paid",
     "colour",
     "gradients",
     "logo",
@@ -38,14 +59,13 @@
     "social",
     "checklist"
   ],
-  "cover": "cover",
   "sections": {
     "s1": {
       "description": "What the kit is and the questions every build starts with",
       "start": "cover"
     },
     "s2": {
-      "description": "Typefaces: the three jobs, free pairings, paid upgrades, the type scale and number rules",
+      "description": "Typefaces: the three jobs, free pairings shown in their own type, the type scale, number rules and paid upgrades",
       "start": "type-roles"
     },
     "s3": {
@@ -65,24 +85,5 @@
       "start": "x-rules"
     }
   },
-  "faces": {
-    "gloock": {
-      "family": "Gloock",
-      "href": "https://fonts.googleapis.com/css2?family=Gloock&display=swap"
-    },
-    "schibsted-grotesk": {
-      "family": "Schibsted Grotesk",
-      "href": "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&display=swap"
-    },
-    "fragment-mono": {
-      "family": "Fragment Mono",
-      "href": "https://fonts.googleapis.com/css2?family=Fragment+Mono&display=swap"
-    },
-    "funnel-display": {
-      "family": "Funnel Display",
-      "href": "https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&display=swap"
-    }
-  },
-  "designSystems": [],
-  "attachments": {}
+  "title": "House style brand kit"
 }

@@ -179,3 +179,9 @@ section.void { background: #06070a; color: #f5f7ff; }
 .book .ask { color: #ff9aa8; }
 .book .bid { color: #7fe0b5; }
 .book .mid td { border-top: 1px solid #6b74d4; border-bottom: 1px solid #6b74d4; color: #ece6da; }
+
+/* Font specimens: one row per pairing */
+.fontrow { display: flex; gap: 32px; border-top: 1px solid #3f49bb; padding: 8px 0 4px; }
+.fontrow .fid { width: 80px; flex-shrink: 0; font-family: 'Fragment Mono', 'Courier New', monospace; font-size: 24px; color: #b9c2ea; }
+.fcell { display: flex; flex-direction: column; }
+.fcap { font-family: 'Fragment Mono', 'Courier New', monospace; font-size: 24px; line-height: 1.2; color: #b9c2ea; margin-top: 4px; }

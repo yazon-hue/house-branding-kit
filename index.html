@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>House style brand kit</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&amp;display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&amp;display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&amp;display=swap">
 <style>
 html, body { margin: 0; background: #0d0f1a; }
 .frame { width: 100%; max-width: 1600px; margin: 0 auto 24px; aspect-ratio: 16 / 9; overflow: hidden; position: relative; container-type: inline-size; }
@@ -197,6 +197,12 @@ section.void { background: #06070a; color: #f5f7ff; }
 .book .bid { color: #7fe0b5; }
 .book .mid td { border-top: 1px solid #6b74d4; border-bottom: 1px solid #6b74d4; color: #ece6da; }
 
+/* Font specimens: one row per pairing */
+.fontrow { display: flex; gap: 32px; border-top: 1px solid #3f49bb; padding: 8px 0 4px; }
+.fontrow .fid { width: 80px; flex-shrink: 0; font-family: 'Fragment Mono', 'Courier New', monospace; font-size: 24px; color: #b9c2ea; }
+.fcell { display: flex; flex-direction: column; }
+.fcap { font-family: 'Fragment Mono', 'Courier New', monospace; font-size: 24px; line-height: 1.2; color: #b9c2ea; margin-top: 4px; }
+
 </style>
 <script>
 // Fallback scaling for browsers without container-query units in transforms
@@ -292,22 +298,19 @@ addEventListener('resize', fit); addEventListener('DOMContentLoaded', fit);
 <tr><td class="tag">JP</td><td>Shippori Mincho</td><td>Onest</td><td class="tag">Commit Mono</td></tr>
 </table>
 <p style="margin-top:32px;font-size:24px">Banned: Inter, Geist, Space Grotesk, Instrument Serif, Fraunces, Syne, Satoshi, General Sans, Clash Display, Switzer, Google Sans, Poppins, Montserrat, DM Sans.</p>
-<p class="note" style="margin-top:auto">All free under an open licence. This deck is set in F2. A deck loads four faces, so only F1 and F2 show in their own type here. JP is for a Japanese brand idea only.</p>
+<p class="note" style="margin-top:auto">All free under an open licence. This deck is set in F2. The next slide shows each pairing in its own type. JP is for a Japanese brand idea only.</p>
 </section>
 </div></div>
-<div class="frame" id="s6"><div class="stage"><section id="type-paid">
-<p class="eyebrow">05 · Paid upgrades</p>
-<h2>Each upgrade brings its own mono.</h2>
-<table class="tbl">
-<tr><th style="width:110px">#</th><th style="width:420px">Display</th><th style="width:500px">Text and numbers</th><th style="width:300px">Foundry</th><th>From</th></tr>
-<tr><td class="tag">P1</td><td>Haffer</td><td>Haffer, SemiMono, Mono</td><td>Displaay</td><td class="tag">€55 a style</td></tr>
-<tr><td class="tag">P2</td><td>Roobert</td><td>Roobert, Semimono, Mono</td><td>Displaay</td><td class="tag">€55 a style</td></tr>
-<tr><td class="tag">P3</td><td>GT Standard Compressed</td><td>GT Standard and Mono</td><td>Grilli Type</td><td class="tag">$80 a style</td></tr>
-<tr><td class="tag">P4</td><td>Druk, once on the H1</td><td>Atlas Grotesk and Typewriter</td><td>Commercial Type</td><td class="tag">$500 the pair</td></tr>
-<tr><td class="tag">P5</td><td>GT Alpina or Times Now</td><td>Roobert or Atlas</td><td>Mixed</td><td class="tag">Ask first</td></tr>
-<tr><td class="tag">P6</td><td>Fedra Sans Display</td><td>Fedra Sans and Mono</td><td>Typotheque</td><td class="tag">Hosted</td></tr>
-</table>
-<p class="soft" style="margin-top:auto">P1 upgrades F1, P2 upgrades F4, P3 upgrades F3, P4 upgrades F5, P5 upgrades F2, and P6 covers Arabic, Cyrillic and CJK. Prices are starting points: get a quote at your traffic before buying. Paid but now common, so restricted: Aeonik, Söhne, Diatype, Suisse, Neue Montreal, GT America.</p>
+<div class="frame" id="s6"><div class="stage"><section id="type-set">
+<p class="eyebrow">05 · Free pairings, set</p>
+<h2 style="margin-bottom:24px">Every free pairing in its own type.</h2>
+<div class="fontrow rise d1"><p class="fid">F1</p><div class="fcell"><img src="assets/c61cc633dd2a4bc6b617647ea5f751ee.png" alt="The headline 400ms fills., set in Funnel Display" style="width:560px;height:56px;object-fit:contain"><p class="fcap">Funnel Display 600</p></div><div class="fcell"><img src="assets/61d7bb0dd15e1a644e58bb77cec37c70.png" alt="A sentence about trading fees, set in Funnel Sans" style="width:540px;height:56px;object-fit:contain"><p class="fcap">Funnel Sans 400</p></div><div class="fcell"><img src="assets/a1c879cd9b0a0f5e83fe8283b99bd319.png" alt="A price and a negative change, set in Commit Mono" style="width:380px;height:56px;object-fit:contain"><p class="fcap">Commit Mono 400</p></div></div>
+<div class="fontrow rise d2"><p class="fid">F2</p><div class="fcell"><img src="assets/84d7fa1143326430221a2b1d84e5332a.png" alt="The headline 400ms fills., set in Gloock" style="width:560px;height:56px;object-fit:contain"><p class="fcap">Gloock 400</p></div><div class="fcell"><img src="assets/f02bc7b7cc47344166ed34425540fbd6.png" alt="A sentence about trading fees, set in Schibsted Grotesk" style="width:540px;height:56px;object-fit:contain"><p class="fcap">Schibsted Grotesk 400</p></div><div class="fcell"><img src="assets/2f35dd9dddfc44d0bb9861f446b5644f.png" alt="A price and a negative change, set in Fragment Mono" style="width:380px;height:56px;object-fit:contain"><p class="fcap">Fragment Mono 400</p></div></div>
+<div class="fontrow rise d3"><p class="fid">F3</p><div class="fcell"><img src="assets/7040a8325030388f4caff4b1d93800a6.png" alt="The headline 400ms fills., set in Mozilla Headline" style="width:560px;height:56px;object-fit:contain"><p class="fcap">Mozilla Headline 600</p></div><div class="fcell"><img src="assets/8bc0a10394a6d51f157bad95e30944f3.png" alt="A sentence about trading fees, set in Afacad" style="width:540px;height:56px;object-fit:contain"><p class="fcap">Afacad 400</p></div><div class="fcell"><img src="assets/8149fff3054a5a29ba6b0e9030909d97.png" alt="A price and a negative change, set in Martian Mono" style="width:380px;height:56px;object-fit:contain"><p class="fcap">Martian Mono 400</p></div></div>
+<div class="fontrow rise d4"><p class="fid">F4</p><div class="fcell"><img src="assets/840c0fe79df7a7bf76c13389fc278ea6.png" alt="The headline 400ms fills., set in Stack Sans Notch" style="width:560px;height:56px;object-fit:contain"><p class="fcap">Stack Sans Notch 600</p></div><div class="fcell"><img src="assets/5eab14d5affcf41d9d7092e68f374a1a.png" alt="A sentence about trading fees, set in Familjen Grotesk" style="width:540px;height:56px;object-fit:contain"><p class="fcap">Familjen Grotesk 400</p></div><div class="fcell"><img src="assets/d748936de593d7d1b25714a5c51307e7.png" alt="A price and a negative change, set in Azeret Mono" style="width:380px;height:56px;object-fit:contain"><p class="fcap">Azeret Mono 400</p></div></div>
+<div class="fontrow rise d5"><p class="fid">F5</p><div class="fcell"><img src="assets/f4ea51c312deea1acae3d3056652af5e.png" alt="The headline 400ms fills., set in Anybody" style="width:560px;height:56px;object-fit:contain"><p class="fcap">Anybody 600, wide</p></div><div class="fcell"><img src="assets/fac1123b308ecb3e75367b4af6f3f573.png" alt="A sentence about trading fees, set in Chivo" style="width:540px;height:56px;object-fit:contain"><p class="fcap">Chivo 400</p></div><div class="fcell"><img src="assets/0341ff253738a0c3a1926486c46c7717.png" alt="A price and a negative change, set in Chivo Mono" style="width:380px;height:56px;object-fit:contain"><p class="fcap">Chivo Mono 400</p></div></div>
+<div class="fontrow rise d5"><p class="fid">JP</p><div class="fcell"><img src="assets/67bdf32f6db2d0bebccfddb7e24aa0e2.png" alt="The headline 400ms fills., set in Shippori Mincho" style="width:560px;height:56px;object-fit:contain"><p class="fcap">Shippori Mincho 400</p></div><div class="fcell"><img src="assets/0d63a644b19c5d5ca722975000717ea2.png" alt="A sentence about trading fees, set in Onest" style="width:540px;height:56px;object-fit:contain"><p class="fcap">Onest 400</p></div><div class="fcell"><img src="assets/cc9b4ed9d1dfb6112dca4a56872e353c.png" alt="A price and a negative change, set in Commit Mono" style="width:380px;height:56px;object-fit:contain"><p class="fcap">Commit Mono 400</p></div></div>
+
 </section>
 </div></div>
 <div class="frame" id="s7"><div class="stage"><section id="type-scale">
@@ -347,8 +350,23 @@ addEventListener('resize', fit); addEventListener('DOMContentLoaded', fit);
 </div>
 </section>
 </div></div>
-<div class="frame" id="s9"><div class="stage"><section id="colour">
-<p class="eyebrow">08 · Colour</p>
+<div class="frame" id="s9"><div class="stage"><section id="type-paid">
+<p class="eyebrow">08 · Paid upgrades</p>
+<h2>Each upgrade brings its own mono.</h2>
+<table class="tbl">
+<tr><th style="width:110px">#</th><th style="width:420px">Display</th><th style="width:500px">Text and numbers</th><th style="width:300px">Foundry</th><th>From</th></tr>
+<tr><td class="tag">P1</td><td>Haffer</td><td>Haffer, SemiMono, Mono</td><td>Displaay</td><td class="tag">€55 a style</td></tr>
+<tr><td class="tag">P2</td><td>Roobert</td><td>Roobert, Semimono, Mono</td><td>Displaay</td><td class="tag">€55 a style</td></tr>
+<tr><td class="tag">P3</td><td>GT Standard Compressed</td><td>GT Standard and Mono</td><td>Grilli Type</td><td class="tag">$80 a style</td></tr>
+<tr><td class="tag">P4</td><td>Druk, once on the H1</td><td>Atlas Grotesk and Typewriter</td><td>Commercial Type</td><td class="tag">$500 the pair</td></tr>
+<tr><td class="tag">P5</td><td>GT Alpina or Times Now</td><td>Roobert or Atlas</td><td>Mixed</td><td class="tag">Ask first</td></tr>
+<tr><td class="tag">P6</td><td>Fedra Sans Display</td><td>Fedra Sans and Mono</td><td>Typotheque</td><td class="tag">Hosted</td></tr>
+</table>
+<p class="soft" style="margin-top:auto">P1 upgrades F1, P2 upgrades F4, P3 upgrades F3, P4 upgrades F5, P5 upgrades F2, and P6 covers Arabic, Cyrillic and CJK. Prices are starting points: get a quote at your traffic before buying. Paid but now common, so restricted: Aeonik, Söhne, Diatype, Suisse, Neue Montreal, GT America.</p>
+</section>
+</div></div>
+<div class="frame" id="s10"><div class="stage"><section id="colour">
+<p class="eyebrow">09 · Colour</p>
 <h2>One colour set per project.</h2>
 <div class="row" style="gap:32px">
 <div class="world rise d1">
@@ -384,8 +402,8 @@ addEventListener('resize', fit); addEventListener('DOMContentLoaded', fit);
 </div>
 </section>
 </div></div>
-<div class="frame" id="s10"><div class="stage"><section id="gradients">
-<p class="eyebrow">09 · Gradients</p>
+<div class="frame" id="s11"><div class="stage"><section id="gradients">
+<p class="eyebrow">10 · Gradients</p>
 <h2>One gradient per colour set.</h2>
 <div class="row" style="gap:40px">
 <div class="rise d1" style="flex:1"><p class="chip-label" style="margin:0 0 12px;font-size:24px">1 · Mocha</p><svg aria-label="Gradient for colour set 1 · Mocha" width="280" height="420" viewBox="0 0 280 420" style="width:280px;height:420px;display:block"><defs><radialGradient id="g0_0" cx="30%" cy="85%" r="75%"><stop offset="0" stop-color="#cdb9a6" stop-opacity="0.9"/><stop offset="1" stop-color="#cdb9a6" stop-opacity="0"/></radialGradient><radialGradient id="g0_1" cx="80%" cy="20%" r="60%"><stop offset="0" stop-color="#4a3428" stop-opacity="1"/><stop offset="1" stop-color="#4a3428" stop-opacity="0"/></radialGradient><filter id="n0"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.05 0"/></filter></defs><rect width="100%" height="100%" fill="#36251c"/><rect width="100%" height="100%" fill="url(#g0_0)"/><rect width="100%" height="100%" fill="url(#g0_1)"/><rect width="100%" height="100%" filter="url(#n0)"/></svg></div>
@@ -401,8 +419,8 @@ addEventListener('resize', fit); addEventListener('DOMContentLoaded', fit);
 </div>
 </section>
 </div></div>
-<div class="frame" id="s11"><div class="stage"><section id="logo" class="paper">
-<p class="eyebrow">10 · Mark and wordmark</p>
+<div class="frame" id="s12"><div class="stage"><section id="logo" class="paper">
+<p class="eyebrow">11 · Mark and wordmark</p>
 <h2>One idea, one colour, clear at 16px.</h2>
 <div class="row" style="gap:80px;flex:1">
 <table class="tbl" style="width:920px">
@@ -426,8 +444,8 @@ addEventListener('resize', fit); addEventListener('DOMContentLoaded', fit);
 </div>
 </section>
 </div></div>
-<div class="frame" id="s12"><div class="stage"><section id="logo-types">
-<p class="eyebrow">11 · Mark types</p>
+<div class="frame" id="s13"><div class="stage"><section id="logo-types">
+<p class="eyebrow">12 · Mark types</p>
 <h2>Three kinds of mark that hold up.</h2>
 <div class="row" style="gap:64px">
 <div class="card rise d1" style="display:flex;flex-direction:column">
@@ -452,8 +470,8 @@ addEventListener('resize', fit); addEventListener('DOMContentLoaded', fit);
 </div>
 </section>
 </div></div>
-<div class="frame" id="s13"><div class="stage"><section id="components" class="paper">
-<p class="eyebrow">12 · Components</p>
+<div class="frame" id="s14"><div class="stage"><section id="components" class="paper">
+<p class="eyebrow">13 · Components</p>
 <h2>Two parts every product ships with.</h2>
 <div class="row" style="gap:96px;flex:1">
 <div class="card rise d1" style="display:flex;flex-direction:column">
@@ -475,8 +493,8 @@ addEventListener('resize', fit); addEventListener('DOMContentLoaded', fit);
 </div>
 </section>
 </div></div>
-<div class="frame" id="s14"><div class="stage"><section id="shape">
-<p class="eyebrow">13 · Corners and spacing</p>
+<div class="frame" id="s15"><div class="stage"><section id="shape">
+<p class="eyebrow">14 · Corners and spacing</p>
 <h2>Square corners on a 4px grid.</h2>
 <div class="row" style="gap:96px;flex:1">
 <div class="col" style="flex:1">
@@ -507,8 +525,8 @@ addEventListener('resize', fit); addEventListener('DOMContentLoaded', fit);
 </div>
 </section>
 </div></div>
-<div class="frame" id="s15"><div class="stage"><section id="motion">
-<p class="eyebrow">14 · Motion</p>
+<div class="frame" id="s16"><div class="stage"><section id="motion">
+<p class="eyebrow">15 · Motion</p>
 <h2>One signature move, then quiet.</h2>
 <div class="row" style="gap:96px">
 <table class="tbl" style="width:860px">
@@ -531,14 +549,14 @@ addEventListener('resize', fit); addEventListener('DOMContentLoaded', fit);
 </div>
 </section>
 </div></div>
-<div class="frame" id="s16"><div class="stage"><section id="proof" class="ember" style="justify-content:center">
-<p class="eyebrow">15 · Proof</p>
+<div class="frame" id="s17"><div class="stage"><section id="proof" class="ember" style="justify-content:center">
+<p class="eyebrow">16 · Proof</p>
 <p class="statement">Proof goes on the first screen.</p>
 <p class="lead" style="max-width:1300px">A live price, the product itself, a wallet input or a backtest that shows its losses. Every figure links on-chain or carries the word demo.</p>
 </section>
 </div></div>
-<div class="frame" id="s17"><div class="stage"><section id="banned" class="paper">
-<p class="eyebrow">16 · Banned on sight</p>
+<div class="frame" id="s18"><div class="stage"><section id="banned" class="paper">
+<p class="eyebrow">17 · Banned on sight</p>
 <h2>What makes a site look generated.</h2>
 <table class="tbl">
 <tr><th style="width:820px">Banned</th><th>Use instead</th></tr>
@@ -554,8 +572,8 @@ addEventListener('resize', fit); addEventListener('DOMContentLoaded', fit);
 <p class="note" style="margin-top:auto">Hexagon buttons and classical halftone art are on the watch list: both are turning common.</p>
 </section>
 </div></div>
-<div class="frame" id="s18"><div class="stage"><section id="copy" class="paper">
-<p class="eyebrow">17 · Copy</p>
+<div class="frame" id="s19"><div class="stage"><section id="copy" class="paper">
+<p class="eyebrow">18 · Copy</p>
 <h2>Write the fact the phrase was hiding.</h2>
 <div class="col rise d1" style="margin-bottom:24px">
 <div class="pair"><span class="label">Before</span><span class="before">Nestled in Solana's vibrant landscape, Pulse stands as a testament to community-driven innovation.</span></div>
@@ -572,8 +590,8 @@ addEventListener('resize', fit); addEventListener('DOMContentLoaded', fit);
 <p class="note" style="margin-top:auto">Never: em dashes, curly quotes, Title Case, delve, pivotal, seamless, unlock, "it's not X, it's Y", "in conclusion". All 40 patterns live in the human-writing skill.</p>
 </section>
 </div></div>
-<div class="frame" id="s19"><div class="stage"><section id="x-rules">
-<p class="eyebrow">18 · X posts</p>
+<div class="frame" id="s20"><div class="stage"><section id="x-rules">
+<p class="eyebrow">19 · X posts</p>
 <h2>A post reads like a ledger entry.</h2>
 <div class="row" style="gap:96px">
 <div class="rules" style="flex:1">
@@ -595,8 +613,8 @@ addEventListener('resize', fit); addEventListener('DOMContentLoaded', fit);
 <p class="note" style="margin-top:auto">Product accounts need Premium: long captions, Articles and roughly ten times the reach of a free account.</p>
 </section>
 </div></div>
-<div class="frame" id="s20"><div class="stage"><section id="x-posts">
-<p class="eyebrow">19 · Post formats, launch week</p>
+<div class="frame" id="s21"><div class="stage"><section id="x-posts">
+<p class="eyebrow">20 · Post formats, launch week</p>
 <h2>Four posts every launch needs.</h2>
 <table class="tbl">
 <tr><th style="width:250px">Format</th><th style="width:330px">When</th><th style="width:640px">Caption</th><th>Media</th></tr>
@@ -608,8 +626,8 @@ addEventListener('resize', fit); addEventListener('DOMContentLoaded', fit);
 <p class="note" style="margin-top:auto">Buybacks go out in tokens, never dollars: a dollar total lets anyone work out what the team made.</p>
 </section>
 </div></div>
-<div class="frame" id="s21"><div class="stage"><section id="x-posts-2">
-<p class="eyebrow">20 · Post formats, after launch</p>
+<div class="frame" id="s22"><div class="stage"><section id="x-posts-2">
+<p class="eyebrow">21 · Post formats, after launch</p>
 <h2>Four more once the product lasts.</h2>
 <table class="tbl">
 <tr><th style="width:250px">Format</th><th style="width:330px">When</th><th style="width:640px">Caption</th><th>Media</th></tr>
@@ -621,8 +639,8 @@ addEventListener('resize', fit); addEventListener('DOMContentLoaded', fit);
 <p class="note" style="margin-top:auto">Never pay people to post: X cut off post-to-earn apps in January 2026. Page grids and asset packs belong on a portfolio account.</p>
 </section>
 </div></div>
-<div class="frame" id="s22"><div class="stage"><section id="x-card">
-<p class="eyebrow">21 · Post cards</p>
+<div class="frame" id="s23"><div class="stage"><section id="x-card">
+<p class="eyebrow">22 · Post cards</p>
 <h2>Two cards carry every post.</h2>
 <div class="row" style="gap:96px">
 <div>
@@ -649,8 +667,8 @@ addEventListener('resize', fit); addEventListener('DOMContentLoaded', fit);
 <p class="soft" style="margin-top:auto">16:9, exported at 1600×900. Mono label top left, one headline or figure, one proof element, deep URL bottom right. Kiln is a made-up example.</p>
 </section>
 </div></div>
-<div class="frame" id="s23"><div class="stage"><section id="social">
-<p class="eyebrow">22 · Social sizes, drawn to one scale</p>
+<div class="frame" id="s24"><div class="stage"><section id="social">
+<p class="eyebrow">23 · Social sizes, drawn to one scale</p>
 <h2>Every surface has a fixed size.</h2>
 <div class="row" style="gap:48px;align-items:flex-end;margin-top:auto">
 <div><div style="width:330px;height:110px;border:2px solid #ece6da"></div><p class="chip-label">X header<br>1500×500<br>keep bottom-left clear</p></div>
@@ -662,8 +680,8 @@ addEventListener('resize', fit); addEventListener('DOMContentLoaded', fit);
 <p class="soft" style="margin-top:48px">Video: MP4, H.264, 1920×1080, 30 to 40 seconds, with the wordmark on the last frame. Free accounts cap video at 140 seconds.</p>
 </section>
 </div></div>
-<div class="frame" id="s24"><div class="stage"><section id="checklist" class="paper">
-<p class="eyebrow">23 · Final check</p>
+<div class="frame" id="s25"><div class="stage"><section id="checklist" class="paper">
+<p class="eyebrow">24 · Final check</p>
 <h2>Before anything ships.</h2>
 <div class="col">
 <div class="check"><span class="n">01</span><span>Zero em dashes and zero curly quotes in every file.</span></div>

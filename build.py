@@ -22,6 +22,7 @@ slides = []
 for n, sid in enumerate(deck["order"], 1):
     src = (ROOT / f"project/slides/{sid}.html").read_text(encoding="utf-8")
     src = re.sub(r"<aside>.*?</aside>", "", src, flags=re.S)  # speaker notes stay out
+    src = re.sub(r'src="/_blob/([0-9a-f]+)"', r'src="assets/\1.png"', src)  # deck images saved in assets/
     slides.append(f'<div class="frame" id="s{n}"><div class="stage">{src}</div></div>')
 
 page = f"""<!DOCTYPE html>
