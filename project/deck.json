@@ -50,6 +50,7 @@
     "shape",
     "motion",
     "proof",
+    "site-rules",
     "banned",
     "copy",
     "x-rules",
@@ -73,7 +74,7 @@
       "start": "colour"
     },
     "s4": {
-      "description": "Motion limits and where proof goes",
+      "description": "Motion limits, where proof goes and the landing page rules",
       "start": "motion"
     },
     "s5": {
