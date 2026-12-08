@@ -18,7 +18,9 @@
     "questions",
     "type-roles",
     "type-tiers",
+    "type-paid",
     "type-scale",
+    "type-numbers",
     "colour",
     "gradients",
     "logo",
@@ -43,7 +45,7 @@
       "start": "cover"
     },
     "s2": {
-      "description": "Typefaces: the three jobs, the allowed pairings and the type scale",
+      "description": "Typefaces: the three jobs, free pairings, paid upgrades, the type scale and number rules",
       "start": "type-roles"
     },
     "s3": {
@@ -64,21 +66,21 @@
     }
   },
   "faces": {
-    "instrument-serif": {
-      "family": "Instrument Serif",
-      "href": "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap"
+    "gloock": {
+      "family": "Gloock",
+      "href": "https://fonts.googleapis.com/css2?family=Gloock&display=swap"
     },
-    "inter-tight": {
-      "family": "Inter Tight",
-      "href": "https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&display=swap"
+    "schibsted-grotesk": {
+      "family": "Schibsted Grotesk",
+      "href": "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&display=swap"
     },
-    "ibm-plex-mono": {
-      "family": "IBM Plex Mono",
-      "href": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
+    "fragment-mono": {
+      "family": "Fragment Mono",
+      "href": "https://fonts.googleapis.com/css2?family=Fragment+Mono&display=swap"
     },
-    "shippori-mincho": {
-      "family": "Shippori Mincho",
-      "href": "https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400&display=swap"
+    "funnel-display": {
+      "family": "Funnel Display",
+      "href": "https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&display=swap"
     }
   },
   "designSystems": [],
