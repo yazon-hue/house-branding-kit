@@ -1,4 +1,4 @@
-/* House style deck: ultramarine ink, paper, one vermilion accent */
+/* House style deck: ultramarine ink, paper, one vermilion accent. One typeface: Schibsted Grotesk. */
 section {
   padding: 128px;
   background: #1b25a6;
@@ -15,10 +15,10 @@ section.ember { background: #a8432a; color: #ece6da; }
 p { margin: 0; font-size: 24px; }
 
 .eyebrow {
-  font-family: 'Fragment Mono', 'Courier New', monospace;
+  font-family: 'Schibsted Grotesk', Arial, sans-serif;
   font-size: 24px;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   color: #b9c2ea;
   margin: 0 0 24px;
 }
@@ -26,11 +26,11 @@ p { margin: 0; font-size: 24px; }
 .ember .eyebrow { color: #f3d9cf; }
 
 h2 {
-  font-family: 'Gloock', Georgia, serif;
-  font-weight: 400;
+  font-family: 'Schibsted Grotesk', Arial, sans-serif;
+  font-weight: 600;
   font-size: 88px;
   line-height: 1.0;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.03em;
   margin: 0 0 48px;
 }
 h3 {
@@ -46,20 +46,20 @@ h3 {
 .ember .lead { color: #f3d9cf; }
 .soft { color: #b9c2ea; }
 .paper .soft { color: #2f3aa0; }
-.mono { font-family: 'Fragment Mono', 'Courier New', monospace; }
-.serif { font-family: 'Gloock', Georgia, serif; font-weight: 400; }
-.funnel { font-family: 'Funnel Display', Arial, sans-serif; font-weight: 600; letter-spacing: -0.02em; }
-.note { font-family: 'Fragment Mono', 'Courier New', monospace; font-size: 24px; color: #b9c2ea; margin-top: 32px; }
+.mono { font-family: 'Schibsted Grotesk', Arial, sans-serif; }
+.serif { font-family: 'Schibsted Grotesk', Arial, sans-serif; font-weight: 600; letter-spacing: -0.03em; }
+.funnel { font-family: 'Schibsted Grotesk', Arial, sans-serif; font-weight: 600; letter-spacing: -0.03em; }
+.note { font-family: 'Schibsted Grotesk', Arial, sans-serif; font-size: 24px; color: #b9c2ea; margin-top: 32px; }
 .paper .note { color: #2f3aa0; }
 
 /* Tables */
 .tbl { width: 100%; border-collapse: collapse; font-size: 24px; }
 .tbl th {
-  font-family: 'Fragment Mono', 'Courier New', monospace;
+  font-family: 'Schibsted Grotesk', Arial, sans-serif;
   font-weight: 400;
   font-size: 24px;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
+  text-transform: none;
+  letter-spacing: 0;
   text-align: left;
   color: #b9c2ea;
   padding: 0 24px 14px 0;
@@ -68,25 +68,25 @@ h3 {
 .tbl td { padding: 13px 24px 13px 0; border-bottom: 1px solid #3f49bb; vertical-align: top; }
 .paper .tbl th { color: #a8432a; border-bottom: 1px solid #1b25a6; }
 .paper .tbl td { border-bottom: 1px solid #c9c4d2; }
-.tbl .tag { font-family: 'Fragment Mono', 'Courier New', monospace; }
+.tbl .tag { font-family: 'Schibsted Grotesk', Arial, sans-serif; }
 
 /* Cards and grids */
 .row { display: flex; gap: 32px; }
 .col { display: flex; flex-direction: column; }
 .card { flex: 1; border-top: 1px solid #6b74d4; padding-top: 24px; }
 .paper .card { border-top: 1px solid #1b25a6; }
-.card .num { font-family: 'Fragment Mono', 'Courier New', monospace; font-size: 24px; color: #b9c2ea; margin-bottom: 20px; }
+.card .num { font-family: 'Schibsted Grotesk', Arial, sans-serif; font-size: 24px; color: #b9c2ea; margin-bottom: 20px; }
 .paper .card .num { color: #a8432a; }
 .card .body { font-size: 24px; color: #b9c2ea; }
 .paper .card .body { color: #2f3aa0; }
 
 /* Cover */
 .cover-title {
-  font-family: 'Gloock', Georgia, serif;
-  font-weight: 400;
+  font-family: 'Schibsted Grotesk', Arial, sans-serif;
+  font-weight: 600;
   font-size: 200px;
   line-height: 0.95;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.035em;
   margin: 0;
   animation: unblur 1.1s cubic-bezier(.16,1,.3,1) both;
 }
@@ -106,7 +106,7 @@ h3 {
 .world .name { font-size: 32px; font-weight: 500; letter-spacing: -0.02em; margin-bottom: 16px; }
 .chip { height: 72px; border: 1px solid #6b74d4; }
 .chip.big { height: 144px; }
-.chip-label { font-family: 'Fragment Mono', 'Courier New', monospace; font-size: 24px; color: #b9c2ea; margin: 8px 0 16px; }
+.chip-label { font-family: 'Schibsted Grotesk', Arial, sans-serif; font-size: 24px; color: #b9c2ea; margin: 8px 0 16px; }
 
 /* Buttons and shapes */
 .btn { font-size: 24px; font-weight: 500; padding: 20px 32px; border-radius: 8px; background: #ece6da; color: #1b25a6; }
@@ -116,47 +116,47 @@ h3 {
 
 /* Before and after */
 .pair { display: flex; gap: 48px; padding: 24px 0; border-top: 1px solid #c9c4d2; }
-.pair .label { width: 140px; flex-shrink: 0; font-family: 'Fragment Mono', 'Courier New', monospace; font-size: 24px; }
+.pair .label { width: 140px; flex-shrink: 0; font-family: 'Schibsted Grotesk', Arial, sans-serif; font-size: 24px; }
 .pair .before { color: #5a5f8a; text-decoration: line-through; }
 .pair .after { color: #1b25a6; }
 
 /* Big statement */
 .statement {
-  font-family: 'Gloock', Georgia, serif;
-  font-weight: 400;
+  font-family: 'Schibsted Grotesk', Arial, sans-serif;
+  font-weight: 600;
   font-size: 200px;
   line-height: 0.95;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.035em;
   margin: 0 0 56px;
 }
 
 /* Checklist */
 .check { display: flex; gap: 32px; padding: 14px 0; border-top: 1px solid #c9c4d2; font-size: 32px; letter-spacing: -0.01em; }
-.check .n { font-family: 'Fragment Mono', 'Courier New', monospace; font-size: 24px; color: #a8432a; width: 56px; flex-shrink: 0; padding-top: 6px; }
+.check .n { font-family: 'Schibsted Grotesk', Arial, sans-serif; font-size: 24px; color: #a8432a; width: 56px; flex-shrink: 0; padding-top: 6px; }
 
 /* Type specimens */
 .spec { flex: 1; display: flex; flex-direction: column; border-top: 1px solid #6b74d4; padding-top: 24px; }
-.spec .k { font-family: 'Fragment Mono', 'Courier New', monospace; font-size: 24px; color: #b9c2ea; margin-bottom: 32px; }
+.spec .k { font-family: 'Schibsted Grotesk', Arial, sans-serif; font-size: 24px; color: #b9c2ea; margin-bottom: 32px; }
 .spec .face { font-size: 32px; font-weight: 500; letter-spacing: -0.02em; margin-bottom: 24px; }
 .spec .rule { font-size: 24px; color: #b9c2ea; margin-top: auto; }
 .scale-row { display: flex; align-items: baseline; border-top: 1px solid #3f49bb; padding: 12px 0; }
-.scale-row .k { width: 440px; flex-shrink: 0; font-family: 'Fragment Mono', 'Courier New', monospace; font-size: 24px; color: #b9c2ea; }
-.paper .tbl td.funnel { font-family: 'Funnel Display', Arial, sans-serif; }
+.scale-row .k { width: 440px; flex-shrink: 0; font-family: 'Schibsted Grotesk', Arial, sans-serif; font-size: 24px; color: #b9c2ea; }
+.paper .tbl td.funnel { font-family: 'Schibsted Grotesk', Arial, sans-serif; }
 
 /* Mock X cards */
 .mock { width: 720px; height: 405px; padding: 28px 32px; display: flex; flex-direction: column; border: 1px solid #6b74d4; }
 .mock.light { background: #ece6da; color: #1b25a6; }
 .mock.dark { background: #141c85; color: #ece6da; }
-.mock .eb { font-family: 'Fragment Mono', 'Courier New', monospace; font-size: 24px; letter-spacing: 0.06em; text-transform: uppercase; }
+.mock .eb { font-family: 'Schibsted Grotesk', Arial, sans-serif; font-size: 24px; letter-spacing: 0; text-transform: none; }
 .mock.light .eb { color: #a8432a; }
 .mock.dark .eb { color: #b9c2ea; }
-.mock .url { font-family: 'Fragment Mono', 'Courier New', monospace; font-size: 24px; margin-top: auto; align-self: flex-end; }
-.mock .fig { font-family: 'Fragment Mono', 'Courier New', monospace; font-weight: 400; font-size: 88px; line-height: 1; letter-spacing: -0.02em; margin: 24px 0 8px; }
+.mock .url { font-family: 'Schibsted Grotesk', Arial, sans-serif; font-size: 24px; margin-top: auto; align-self: flex-end; }
+.mock .fig { font-family: 'Schibsted Grotesk', Arial, sans-serif; font-weight: 500; font-size: 88px; line-height: 1; letter-spacing: -0.02em; margin: 24px 0 8px; }
 
 /* Components */
 .panel { border: 1px solid #1b25a6; padding: 24px; }
-.panel .line { display: flex; justify-content: space-between; font-family: 'Fragment Mono', 'Courier New', monospace; font-size: 24px; padding: 8px 0; border-bottom: 1px solid #c9c4d2; }
-.honest { font-family: 'Fragment Mono', 'Courier New', monospace; font-size: 24px; color: #a8432a; margin-top: 8px; }
+.panel .line { display: flex; justify-content: space-between; font-family: 'Schibsted Grotesk', Arial, sans-serif; font-size: 24px; padding: 8px 0; border-bottom: 1px solid #c9c4d2; }
+.honest { font-family: 'Schibsted Grotesk', Arial, sans-serif; font-size: 24px; color: #a8432a; margin-top: 8px; }
 
 /* Post rule lists */
 .rules { display: flex; flex-direction: column; }
@@ -182,6 +182,6 @@ section.void { background: #06070a; color: #f5f7ff; }
 
 /* Font specimens: one row per pairing */
 .fontrow { display: flex; gap: 32px; border-top: 1px solid #3f49bb; padding: 8px 0 4px; }
-.fontrow .fid { width: 80px; flex-shrink: 0; font-family: 'Fragment Mono', 'Courier New', monospace; font-size: 24px; color: #b9c2ea; }
+.fontrow .fid { width: 80px; flex-shrink: 0; font-family: 'Schibsted Grotesk', Arial, sans-serif; font-size: 24px; color: #b9c2ea; }
 .fcell { display: flex; flex-direction: column; }
-.fcap { font-family: 'Fragment Mono', 'Courier New', monospace; font-size: 24px; line-height: 1.2; color: #b9c2ea; margin-top: 4px; }
+.fcap { font-family: 'Schibsted Grotesk', Arial, sans-serif; font-size: 24px; line-height: 1.2; color: #b9c2ea; margin-top: 4px; }

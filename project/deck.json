@@ -8,21 +8,9 @@
   },
   "designSystems": [],
   "faces": {
-    "fragment-mono": {
-      "family": "Fragment Mono",
-      "href": "https://fonts.googleapis.com/css2?family=Fragment+Mono&display=swap"
-    },
-    "funnel-display": {
-      "family": "Funnel Display",
-      "href": "https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&display=swap"
-    },
-    "gloock": {
-      "family": "Gloock",
-      "href": "https://fonts.googleapis.com/css2?family=Gloock&display=swap"
-    },
     "schibsted-grotesk": {
       "family": "Schibsted Grotesk",
-      "href": "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&display=swap"
+      "href": "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap"
     }
   },
   "format": {
@@ -46,6 +34,7 @@
     "gradients",
     "logo",
     "logo-types",
+    "graphics",
     "components",
     "shape",
     "motion",
@@ -66,11 +55,11 @@
       "start": "cover"
     },
     "s2": {
-      "description": "Typefaces: the three jobs, free pairings shown in their own type, the type scale, number rules and paid upgrades",
+      "description": "Type: one typeface per brand, the five free choices shown, the type scale, number rules and paid typefaces",
       "start": "type-roles"
     },
     "s3": {
-      "description": "Five colour sets and their gradients, the mark and three mark types, the personality object and the fee at the trade, corners and spacing",
+      "description": "Five colour sets and their gradients, the mark and three mark types, free graphics and their treatment, the personality object and the fee at the trade, corners and spacing",
       "start": "colour"
     },
     "s4": {

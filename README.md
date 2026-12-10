@@ -1,6 +1,6 @@
 # House branding kit
 
-The house style every website, app and X post starts from: typefaces and their jobs, free and paid font pairings with each free pairing shown in its own type, number setting for trading screens, five colour sets and their gradients, logo rules and mark types, components, motion limits, banned patterns, copy rules, landing page rules, X post formats and social sizes. 26 slides.
+The house style every website, app and X post starts from: one typeface per brand with the five free choices shown in their own type, paid typefaces, number setting for trading screens, five colour sets and their gradients, logo rules and mark types, free graphics sources and the one treatment every image gets, components, motion limits, banned patterns, copy rules, landing page rules, X post formats and social sizes. 27 slides.
 
 ## What's here
 
@@ -12,4 +12,4 @@ The house style every website, app and X post starts from: typefaces and their j
 
 The live, editable deck is the Claude Slides version. Edit there, then ask Claude to push the latest version here, and the source files and `index.html` get refreshed together.
 
-Fonts load from Google Fonts: Instrument Serif, Inter Tight, IBM Plex Mono and Shippori Mincho. Offline, the page falls back to system fonts.
+The deck is set in Schibsted Grotesk, loaded from Google Fonts; the type specimen slide shows the other free typefaces as images in `assets/`. Offline, the page falls back to system fonts.
